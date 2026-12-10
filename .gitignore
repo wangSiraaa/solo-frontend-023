@@ -1,0 +1,6 @@
+node_modules/
+.local-libs/
+chrome/
+server/data.json
+*.log
+/core

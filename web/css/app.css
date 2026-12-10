@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.5 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f4f6f4; color: #1f2d20; }
+.topbar { display: flex; align-items: center; gap: 18px; padding: 10px 18px;
+  background: #23402b; color: #eef5ee; }
+.topbar h1 { font-size: 17px; margin: 0; }
+.topbar nav { display: flex; gap: 12px; }
+.topbar nav a { color: #cfe3cf; text-decoration: none; padding: 4px 10px; border-radius: 6px; }
+.topbar nav a.active, .topbar nav a:hover { background: #3a5f44; color: #fff; }
+.pill { margin-left: auto; font-size: 12px; padding: 3px 10px; border-radius: 999px;
+  background: #6b7f6e; }
+.pill.on { background: #2e7d4f; }
+main { padding: 16px 18px; }
+.hint { color: #6a7a6c; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+th, td { padding: 7px 9px; border-bottom: 1px solid #e6ebe6; text-align: left; font-size: 13px; }
+th { background: #eef3ee; }
+tr.selected { background: #fff7dd; }
+.bar { position: relative; height: 8px; width: 160px; background: #e2e8e2; border-radius: 4px; overflow: hidden; }
+.bar > i { position: absolute; inset: 0 auto 0 0; background: #3a8f5b; transition: width .25s linear; }
+.bar.due > i { background: #c0392b; }
+.tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; }
+.tag.due { background: #fde3de; color: #a5281b; }
+.tag.closed { background: #e4e7e4; color: #555; }
+.tag.ok { background: #dff0e4; color: #2e7d4f; }
+.tag.ext { background: #fff0d4; color: #9a6a12; }
+button { border: 1px solid #3a5f44; background: #fff; color: #23402b; border-radius: 6px;
+  padding: 3px 10px; cursor: pointer; font-size: 12px; }
+button:disabled { opacity: .45; cursor: default; }
+button.primary { background: #2e7d4f; color: #fff; }
+.row { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+.card { background: #fff; border-radius: 8px; padding: 14px 16px; margin-bottom: 14px; }
+.muted { color: #78867a; font-size: 12px; }
+.log { font-family: ui-monospace, monospace; font-size: 12px; max-height: 220px; overflow: auto;
+  background: #1f2d20; color: #bfe0c4; padding: 10px; border-radius: 8px; }

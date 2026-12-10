@@ -1,0 +1,15 @@
+{
+  "name": "junfang-patrol",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "test:e2e": "bash run-e2e.sh"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "playwright-core": "1.49",
+    "ws": "^8.23.2"
+  }
+}
